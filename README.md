@@ -15,7 +15,7 @@ Open `index.html` in a modern browser, or enable GitHub Pages for this repositor
 - Chests, inventory, demolition refunds and local autosaves
 - Camera pan/zoom, quick-build hotkeys, inspector and basic research
 
-## Controls
+## Interface refresh\n- Dark industrial HUD with a larger central map, categorized construction menu, live tile coordinates and searchable building list\n- Responsive layout for smaller screens and clearer inventory, power, inspector and research panels\n\n## Controls
 - WASD: pan camera
 - Arrow keys: move the worker
 - Mouse wheel: zoom
