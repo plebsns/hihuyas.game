@@ -11,7 +11,7 @@ Open `index.html` in a modern browser, or enable GitHub Pages for this repositor
 - Splitters and inserters
 - Electric furnaces and assemblers
 - Recipes for iron/copper plates, gears, circuits and science packs
-- First research upgrade consumes 10 science packs and increases powered machine speed by 15%
+- First research upgrade consumes 10 science packs and increases powered production speed by 15%
 - Coal generators and pole-connected electricity networks
 - Chests, inventory, demolition refunds and local autosaves
 - Fluid networks: powered pumps, connected pipes, 500-unit tanks and oil refining into polymer
