@@ -6,13 +6,14 @@ A browser-based, top-down factory automation sandbox. Simulation and saves run l
 Open `index.html` in a modern browser, or enable GitHub Pages for this repository (Settings → Pages → Deploy from a branch → `main` / root).
 
 ## Current systems
-- Procedurally generated resource fields: iron, copper, coal and stone
+- Procedurally generated resource fields: iron, copper, coal, stone, water and crude oil
 - Mining drills and directional conveyor belts
 - Splitters and inserters
 - Electric furnaces and assemblers
 - Recipes for iron/copper plates, gears, circuits and science packs
 - Coal generators and pole-connected electricity networks
 - Chests, inventory, demolition refunds and local autosaves
+- Fluid networks: powered pumps, connected pipes, 500-unit tanks and oil refining into polymer
 - Camera pan/zoom, quick-build hotkeys, inspector and basic research
 
 ## Interface refresh\n- Dark industrial HUD with a larger central map, categorized construction menu, live tile coordinates and searchable building list\n- Responsive layout for smaller screens and clearer inventory, power, inspector and research panels\n\n## Controls
@@ -23,13 +24,23 @@ Open `index.html` in a modern browser, or enable GitHub Pages for this repositor
 - Right click: demolish a building
 - R: rotate placement / selected building
 - 1–9: select a building
-- Q: cancel placement
+- Q: eyedropper on a hovered building; otherwise cancel placement
+- I: toggle detailed hover information
+- Ctrl+C / Ctrl+V: copy and place a building
 - Space: pause/resume
 - F: follow worker
 - E: harvest a tree or a resource tile under the worker
 
+## Fluids (first implementation)
+- Water and crude-oil deposits are generated in the world and can be inspected like ore fields.
+- Place a pump directly on a water or oil deposit, then connect it to a pipe or tank on an adjacent tile.
+- Pumps require electrical power and move up to 0.8 fluid units per second.
+- A pipe stores up to 12 units; a connected tank adds 500 units of storage.
+- A powered refinery adjacent to the same oil network consumes 1 crude-oil unit per 4 seconds and produces 1 polymer.
+- A connected pipe network can carry only one fluid type at a time. Water currently has no consumer; steam, water-fed production and multi-output refining are future work.
+
 ## Notes
-This is an evolving prototype. More advanced logistics, fluids, trains, expanded research progression, balancing, and automated browser tests are future work. Saves are stored in browser localStorage and are local to that browser/device.
+This is an evolving prototype. Trains, advanced logistics, expanded research progression, balancing, and automated browser tests are future work. Saves are stored in browser localStorage and are local to that browser/device.
 
 All code and placeholder visuals in this repository are original for this project; no Factorio source files or assets are included.
 
