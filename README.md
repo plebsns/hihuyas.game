@@ -14,7 +14,7 @@ Open `index.html` in a modern browser, or enable GitHub Pages for this repositor
 - First research upgrade consumes 10 science packs and increases powered production speed by 15%
 - Coal generators and pole-connected electricity networks
 - Chests, inventory, demolition refunds and local autosaves
-- Fluid networks: powered pumps, connected pipes, 500-unit tanks and oil refining into polymer
+- Fluid networks: powered pumps, connected pipes, 500-unit tanks, oil refining into polymer and water-fed concrete mixing
 - Camera pan/zoom, quick-build hotkeys, inspector and basic research
 
 ## Interface refresh\n- Dark industrial HUD with a larger central map, categorized construction menu, live tile coordinates and searchable building list\n- Responsive layout for smaller screens and clearer inventory, power, inspector and research panels\n\n## Controls
@@ -25,7 +25,7 @@ Open `index.html` in a modern browser, or enable GitHub Pages for this repositor
 - Right click: demolish a building
 - R: rotate placement / selected building
 - 1–9, 0, - and =: select build slots 1–12
-- Shift+1–4: select build slots 13–16
+- Shift+1–5: select build slots 13–17
 - Q: eyedropper on a hovered building; otherwise cancel placement
 - Alt or I: toggle detailed hover information
 - Ctrl+C / Ctrl+V: copy and place a building
@@ -40,6 +40,7 @@ Open `index.html` in a modern browser, or enable GitHub Pages for this repositor
 - Pumps require electrical power and move up to 0.8 fluid units per second.
 - A pipe stores up to 12 units; a connected tank adds 500 units of storage.
 - A powered refinery adjacent to the same oil network consumes 1 crude-oil unit per 4 seconds and produces 1 polymer.
+- A powered concrete mixer next to a water network consumes 0.5 water and 1 stone every 2 seconds to produce 1 concrete. Feed stone from an adjacent conveyor.
 - A connected pipe network can carry only one fluid type at a time. Water currently has no consumer; steam, water-fed production and multi-output refining are future work.
 
 ## Notes
