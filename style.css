@@ -42,3 +42,5 @@ main.hide-left{grid-template-columns:minmax(0,1fr) 292px}main.hide-right{grid-te
 
 /* Portable colony backups */
 #export-save,#import-save{font-size:8px;color:#c5d5b6}#import-file{display:none}@media(max-width:1180px){#export-save,#import-save{padding:0 6px;font-size:7px}}@media(max-width:900px){#export-save,#import-save{display:none}}
+
+.status-speed{border:1px solid #485b43;background:#202d22;color:#d9e7ca;padding:5px 8px;font:600 9px var(--mono);cursor:pointer}.status-speed:hover{border-color:#b4c992;color:#fff}@media(max-width:620px){.status-speed{font-size:7px;padding:4px 5px}}
