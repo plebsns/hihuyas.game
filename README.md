@@ -17,7 +17,10 @@ Open `index.html` in a modern browser, or enable GitHub Pages for this repositor
 - Fluid networks: powered pumps, connected pipes, 500-unit tanks, oil refining into polymer and water-fed concrete mixing
 - Camera pan/zoom, quick-build hotkeys, inspector and basic research
 
-## Interface refresh\n- Dark industrial HUD with a larger central map, categorized construction menu, live tile coordinates and searchable building list\n- Responsive layout for smaller screens and clearer inventory, power, inspector and research panels\n\n## Controls
+## Interface refresh
+- Dark industrial HUD with a larger central map, categorized construction menu, live tile coordinates and searchable building list\n- Responsive layout for smaller screens and clearer inventory, power, inspector and research panels
+
+## Controls
 - WASD: pan camera
 - Arrow keys: move the worker
 - Mouse wheel: zoom
@@ -43,7 +46,7 @@ Open `index.html` in a modern browser, or enable GitHub Pages for this repositor
 - A pipe stores up to 12 units; a connected tank adds 500 units of storage.
 - A powered refinery adjacent to the same oil network consumes 1 crude-oil unit per 4 seconds and produces 1 polymer.
 - A powered concrete mixer next to a water network consumes 0.5 water and 1 stone every 2 seconds to produce 1 concrete. Feed stone from an adjacent conveyor.
-- A connected pipe network can carry only one fluid type at a time. Water currently has no consumer; steam, water-fed production and multi-output refining are future work.
+- A connected pipe network can carry only one fluid type at a time. Water is used by concrete mixers; steam systems, water-fed power generation and multi-output refining are future work.
 
 ## Notes
 This is an evolving prototype. Trains, advanced logistics, expanded research progression, balancing, and automated browser tests are future work. Saves are stored in browser localStorage and are local to that browser/device.
