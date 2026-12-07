@@ -23,10 +23,12 @@ Open `index.html` in a modern browser, or enable GitHub Pages for this repositor
 - Left click: place selected building; click an existing building to inspect it
 - Right click: demolish a building
 - R: rotate placement / selected building
-- 1–9: select a building
+- 1–9, 0, - and =: select build slots 1–12
+- Shift+1–4: select build slots 13–16
 - Q: eyedropper on a hovered building; otherwise cancel placement
 - I: toggle detailed hover information
 - Ctrl+C / Ctrl+V: copy and place a building
+- Inserter inspector: cycle its item filter; splitters alternate their output side
 - Space: pause/resume
 - F: follow worker
 - E: harvest a tree or a resource tile under the worker
