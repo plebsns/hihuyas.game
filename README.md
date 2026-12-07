@@ -28,6 +28,7 @@ Open `index.html` in a modern browser, or enable GitHub Pages for this repositor
 - Shift+1–5: select build slots 13–17
 - Q: eyedropper on a hovered building; otherwise cancel placement
 - Alt or I: toggle detailed hover information
+- B: toggle the build panel; N: toggle the information panel
 - Ctrl+C / Ctrl+V: copy and place a building
 - Inserter inspector: cycle its item filter; splitters alternate their output side
 - Space: pause/resume
