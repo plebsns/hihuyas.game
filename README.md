@@ -30,7 +30,8 @@ Open `index.html` in a modern browser, or enable GitHub Pages for this repositor
 - Alt or I: toggle detailed hover information
 - B: toggle the build panel; N: toggle the information panel
 - Ctrl+C / Ctrl+V: copy and place a building
-- Inserter inspector: cycle its item filter; splitters alternate their output side
+- Inserters can move items between belts and chests; cycle the item filter in the inspector
+- Splitters alternate their output side
 - Space: pause/resume
 - F: follow worker
 - E: harvest a tree or a resource tile under the worker
