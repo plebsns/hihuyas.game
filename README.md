@@ -37,7 +37,7 @@ Open `index.html` in a modern browser, or enable GitHub Pages for this repositor
 - E: harvest a tree or a resource tile under the worker
 
 ## Fluids (first implementation)
-- Water and crude-oil deposits are generated in the world and can be inspected like ore fields.
+- Water and crude-oil deposits are generated in the world and can be inspected like ore fields. Existing saves without fluid deposits receive new deposits automatically.
 - Place a pump directly on a water or oil deposit, then connect it to a pipe or tank on an adjacent tile.
 - Pumps require electrical power and move up to 0.8 fluid units per second.
 - A pipe stores up to 12 units; a connected tank adds 500 units of storage.
