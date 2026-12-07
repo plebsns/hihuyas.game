@@ -32,3 +32,14 @@ Open `index.html` in a modern browser, or enable GitHub Pages for this repositor
 This is an evolving prototype. More advanced logistics, fluids, trains, expanded research progression, balancing, and automated browser tests are future work. Saves are stored in browser localStorage and are local to that browser/device.
 
 All code and placeholder visuals in this repository are original for this project; no Factorio source files or assets are included.
+
+
+## Power grid simulation (phase 1)
+- Synchronous grid frequency in Hz with phase angle and inertia
+- Coal generators contribute rotating inertia; load imbalance moves frequency
+- Low frequency slows production and can trigger a blackout
+- Batteries (100 kWh / 30 kW) and supercapacitors (8 kWh / 120 kW) buffer shortfalls
+- Smart breakers shed lower-priority production loads when frequency falls
+- Energy state and storage charge are included in local saves
+
+This is a simplified game simulation, not a physical-grade electrical network model. Frequency, inertia, and storage are gameplay abstractions.
