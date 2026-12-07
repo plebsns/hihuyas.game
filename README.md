@@ -36,6 +36,8 @@ Open `index.html` in a modern browser, or enable GitHub Pages for this repositor
 - Inserters can move items between belts and chests; cycle the item filter in the inspector
 - Splitters alternate their output side
 - Space: pause/resume
+- Click the speed readout or press +: cycle simulation speed (1× / 2× / 3×)
+- Export / Import: create or restore a portable JSON backup
 - F: follow worker
 - E: harvest a tree or a resource tile under the worker
 
