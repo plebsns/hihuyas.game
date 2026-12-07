@@ -33,3 +33,11 @@
 .fluid-cell small{font-size:8px;color:#aab59e;letter-spacing:.08em}
 .fluid-cell b{font-size:13px;color:#dce7cf;margin-top:3px;font-variant-numeric:tabular-nums}
 .fluid-cell.water b{color:#8bc4d8}.fluid-cell.oil b{color:#d9a16c}
+
+main.hide-left{grid-template-columns:minmax(0,1fr) 246px}
+main.hide-right{grid-template-columns:224px minmax(0,1fr)}
+main.hide-left.hide-right{grid-template-columns:minmax(0,1fr)}
+main.hide-left .left,main.hide-right .right{display:none}
+@media(max-width:980px){main.hide-left{grid-template-columns:minmax(0,1fr) 215px}}
+@media(max-width:740px){main.hide-left{grid-template-columns:minmax(0,1fr)}main.hide-right{grid-template-columns:180px minmax(0,1fr)}main.hide-left.hide-right{grid-template-columns:minmax(0,1fr)}main.hide-right .right{display:none}}
+@media(max-width:520px){main.hide-right{grid-template-columns:142px minmax(0,1fr)}}
