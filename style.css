@@ -26,3 +26,10 @@
 .map-coordinates{right:153px}
 @media(max-width:740px){.minimap-frame{width:102px;height:114px;right:7px;top:42px;padding:4px}.minimap-frame canvas{width:92px;height:92px}.minimap-frame span{font-size:6px}.map-coordinates{right:117px}}
 @media(max-width:520px){.minimap-frame{width:84px;height:96px;top:39px;right:5px;padding:3px}.minimap-frame canvas{width:76px;height:76px}.map-coordinates{right:95px;top:6px;font-size:7px}}
+
+.fluid-summary{display:grid;grid-template-columns:1fr 1fr;gap:4px}
+.fluid-cell{background:#151f19;border:1px solid #43523f;padding:7px}
+.fluid-cell small,.fluid-cell b{display:block}
+.fluid-cell small{font-size:8px;color:#aab59e;letter-spacing:.08em}
+.fluid-cell b{font-size:13px;color:#dce7cf;margin-top:3px;font-variant-numeric:tabular-nums}
+.fluid-cell.water b{color:#8bc4d8}.fluid-cell.oil b{color:#d9a16c}
